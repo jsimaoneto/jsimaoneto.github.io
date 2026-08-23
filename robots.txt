@@ -37,3 +37,4 @@ User-agent: CCBot
 Allow: /
 
 Sitemap: https://jsimaoneto.github.io/psimaoneto/sitemap.xml
+Sitemap: https://jsimaoneto.github.io/manual-empresas/sitemap.xml
